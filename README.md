@@ -5,11 +5,8 @@ Descrição do Projeto:
 Este projeto consiste no desenvolvimento de uma calculadora simples em Python, capaz de realizar as quatro operações matemáticas básicas:
 
 +: Adição
-
 -: Subtração
-
 x: Multiplicação
-
 %: Divisão
 
 O objetivo principal não é a complexidade, mas sim relembrar e praticar os conceitos fundamentais da linguagem Python, como sintaxe, entrada e saída de dados, estruturas condicionais e funções.
@@ -23,27 +20,18 @@ Relembrar a sintaxe básica do Python
 Praticar o uso de:
 
 Variáveis
-
 Operadores matemáticos
-
 Estruturas condicionais (if, elif, else)
-
 Funções
-
 Entrada de dados com input()
-
 Saída de dados com print()
-
 Reforçar a lógica de programação
 
 Funcionalidades:
 
 Escolha da operação matemática
-
 Inserção de dois números pelo usuário
-
 Exibição do resultado da operação escolhida
-
 Tratamento simples de erro (como divisão por zero, valores não numéricos)
 
 Tecnologias Utilizadas:
@@ -58,14 +46,13 @@ Clone este repositório:
 
 git clone https://github.com/isadoraacosta/calculadora-python
 
-
 Acesse a pasta do projeto:
 
 cd calculadora-python
 
 Execute o arquivo principal:
 
-python calculadora.py
+python main.py
 
 Observações:
 
