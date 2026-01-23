@@ -27,8 +27,12 @@ while (ok == 1):
             result = multiplicao(n1, n2)
             print("O resultado é:", result)
         elif opcao == "4":
-            result = divisao(n1, n2)
-            print("O resultado é:", result)
+            if(n1 or n1 == 0):
+                print('Divisão por zero não pode ser realizada. Tente novamente. ')
+                break
+            else:
+                result = divisao(n1, n2)
+                print("O resultado é:", result)
     else:
         print("Saindo da calculadora... :)")
         break
