@@ -50,7 +50,7 @@ Tecnologias Utilizadas:
 
 Python 3
 
-▶️ Como Executar o Projeto
+Como Executar o Projeto:
 
 Certifique-se de ter o Python 3 instalado na sua máquina
 
